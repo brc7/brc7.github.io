@@ -1,4 +1,7 @@
-<script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
+{% if content contains '\(' or content contains '\[' or content contains '$$' or content contains '<math' %}
+{% comment %}MathJax 3.2.2, es5/tex-mml-svg.js from the mathjax npm package, including SVG fonts.{% endcomment %}
+<script defer src="{{ '/assets/vendor/mathjax/tex-mml-svg.js' | relative_url }}"></script>
+{% endif %}
 <script src="{{"/assets/vendor/jquery/jquery.min.js" | relative_url }}"></script>
 <script src="{{"/assets/vendor/bootstrap/js/bootstrap.bundle.min.js" | relative_url }}"></script>
 <script src="{{"/assets/vendor/startbootstrap-clean-blog/js/clean-blog.min.js" | relative_url }}"></script>

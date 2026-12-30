@@ -259,7 +259,7 @@ pre {
 /* MathJax Overflow fix 
 /* ------------------------------------------------------------------ */
 
-.MathJax_Display {
+mjx-container[display="true"] {
   text-align: center;
   overflow-y: hidden;
   overflow-x: auto;
